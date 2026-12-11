@@ -4,9 +4,9 @@ import tailwindcss from "@tailwindcss/vite";
 import react from "@vitejs/plugin-react";
 
 export default defineConfig({
-  // Served from GitHub Pages subpath (/ncicv2rf/).
-  // When a custom domain (public/CNAME) is attached, switch base to "/".
-  base: "/ncicv2rf/",
+  // Custom domain visitconnect.site (public/CNAME) serves from the root.
+  // If the domain is ever removed, switch base back to "/ncicv2rf/" or every asset 404s.
+  base: "/",
   plugins: [react(), tailwindcss()],
   resolve: { alias: { "@": path.resolve(__dirname, "./src") } },
 });
